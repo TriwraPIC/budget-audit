@@ -4,7 +4,7 @@
 
 ## 使用方式
 
-1. https://triwrapic.github.io/budget-audit/。
+1. https://triwrapic.github.io/budget-audit/
 2. 把全部表件的 Excel 一起拖進「表件檔案」區，程式依檔名自動歸到對應表件；歸錯的用各列「選檔」更換。
 3. 選擇要檢核的分署，按「執行檢核」。
 4. 看結果，或按「下載 Excel 結果檔」。
